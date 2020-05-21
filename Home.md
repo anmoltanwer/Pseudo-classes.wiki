@@ -1,5 +1,5 @@
 Welcome to the Pseudo-classes wiki!
-**form**
+Form
 input-class/id : focus{
 }//when we click on that input field.
 input-class/id : focus:required{
@@ -18,3 +18,9 @@ article > p:first-of-type(2) {}
 //select first element inside the parent element.
 article > p:last-of-type(2) {}
 //select last element inside the parent element.
+article > p:last-child {}
+//select para which is last child inside the article.
+article > p:nth-child(2) {}
+//select para which is nth child inside the article.
+article > p:nth-last-child(2) {}
+//select para which is nth last child inside the article.
