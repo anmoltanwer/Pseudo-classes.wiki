@@ -1,3 +1,5 @@
+
+***
 Welcome to the Pseudo-classes wiki!
 Form
 input-class/id : focus{
@@ -9,7 +11,7 @@ cursor:not-allowed
 }//when we click on the disabled input field.
 input-class/id : hover{
 }
--------------------------
+
 article > p:nth-of-type(2) {}
 //select nth element inside the parent element.
 article > p:nth-last-of-type(2) {}
